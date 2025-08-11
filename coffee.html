@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гайд: Кава та Серце</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #ada9a9;
+      color: #fff;
+      padding: 80px 20px 40px;
+      background-image:
+        radial-gradient(circle at 25% 30%, rgba(255,255,255,0.07), transparent 50%),
+        radial-gradient(circle at 75% 70%, rgba(0,0,0,0.04), transparent 50%);
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #607d8b;
+      border: 1px solid rgba(100, 85, 60, 0.06);
+      border-radius: 24px;
+      padding: 60px 50px;
+      position: relative;
+      box-shadow:
+        0 20px 80px rgba(100, 90, 60, 0.18),
+        inset 0 0 14px rgba(80,60,30,0.04);
+    }
+    h1 {
+      font-size: 2.4rem;
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+    h2, h3 {
+      font-size: 1.6rem;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+    p, ul li {
+      color: #fff;
+      font-size: 1.12rem;
+      margin-bottom: 16px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 20px 0 40px;
+    }
+    ul li {
+      position: relative;
+      padding-left: 26px;
+    }
+    ul li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    strong {
+      font-weight: 700;
+      background: rgba(255,255,255,0.13);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .highlight {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 6px solid #fff;
+      padding: 18px 24px;
+      border-radius: 16px;
+      font-weight: 600;
+      margin: 40px 0;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.07);
+      font-size: 1.12rem;
+    }
+    .back-link {
+      text-align: center;
+      margin-top: 60px;
+    }
+    .back-link a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .container { padding: 30px 10px; }
+      h1 { font-size: 2rem; }
+      h2, h3 { font-size: 1.28rem; }
+      p, ul li, .highlight { font-size: 1.01rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Кава та Серце</h1>
+
+    <h2>Чи безпечне вживання кави?</h2>
+    <p>
+      Люди, які пʼють каву зранку, мають нижчі ризики смертності від серцево-судинних захворювань порівняно з тими, хто вживає каву протягом дня.
+      <strong>Вживання кави</strong> може бути здоровою звичкою, проте кардіологи радять робити це у ранкові години.
+    </p>
+    <p>
+      Помірне споживання кави знижує ризики <strong>гіпертонії</strong>, <strong>серцевої недостатності</strong>, <strong>миготливої аритмії</strong> та рівень холестерину.
+    </p>
+
+    <h2>Які дози кофеїну вважаються безпечними?</h2>
+    <p>
+      До <strong>400 мг</strong> на добу (приблизно 4–5 чашок кави). Проте це не абсолютна норма — чутливість до кофеїну різниться.
+    </p>
+    <ul>
+      <li>Слідкуйте за власними відчуттями та реакцією організму</li>
+      <li>Кофеїн може прискорювати серцебиття та підвищувати тиск</li>
+      <li>У чутливих людей навіть 4–5 чашок можуть бути забагато</li>
+    </ul>
+    <div class="highlight">
+      <strong>Вагітним та годуючим жінкам рекомендовано до 2 чашок кави на добу</strong>
+    </div>
+    <p>
+      Споживання понад <strong>600 мг</strong> кофеїну на добу підвищує ризик гіпертонії, тахікардії, у тому числі миготливої аритмії.
+    </p>
+
+    <h2>Чи важливий спосіб приготування кави?</h2>
+    <p>
+      Кава містить олії — <strong>дитерпени кафестол і кахвеол</strong>, які можуть підвищувати рівень холестерину. 
+      Їх можна зменшити за допомогою паперової фільтрації.
+    </p>
+    <ul>
+      <li>Людям із високим серцево-судинним ризиком варто надавати перевагу фільтрованій каві</li>
+      <li>Найбільш некорисний метод — заварювання у турці (але смачно )</li>
+    </ul>
+
+    <div class="back-link">
+      <a href="index.html">← Назад до гайдів</a>
+    </div>
+  </div>
+</body>
+</html>
